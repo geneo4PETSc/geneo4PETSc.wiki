@@ -13,6 +13,11 @@ Typically, to give a hint to find Metis, you need to export:
 - export Metis_DIR="/path/to/metis/local"
 - export CMAKE_PREFIX_PATH="/path/to/metis/local:${CMAKE_PREFIX_PATH}"
 
+Headers are not found:
+======================
+
+Did you install libstdc++-dev ?
+
 Symbols are not found when linking:
 ===================================
 
