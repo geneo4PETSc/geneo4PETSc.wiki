@@ -16,7 +16,9 @@ Typically, to give a hint to find Metis, you need to export:
 Headers are not found:
 ======================
 
-Did you install libstdc++-dev ? Do you have a recent C++ compiler (C++11) ?
+C++ header: do you have a recent C++ compiler (C++11), and, did you install libstdc++-dev ?
+
+dlfcn.h: did you install libc-dev ?
 
 Symbols are not found when linking:
 ===================================
