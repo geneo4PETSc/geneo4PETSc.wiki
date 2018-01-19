@@ -23,9 +23,9 @@ dlfcn.h: did you install libc-dev ?
 Symbols are not found when linking:
 ===================================
 
-You need to check that all prerequisites are consistent (unless link may break). Typically, the MPI/Boost/Metis installs found by CMake must be the ones PETSc and SLEPc use.
+You need to check that all prerequisites are consistent (unless link may break). Typically, the MPI/Boost/Metis installs found by CMake must be the ones used by PETSc and SLEPc.
 
-Remove CMakeCache.txt if any. Set environment variables (PKG_CONFIG_PATH, CMAKE_PREFIX_PATH) before running cmake. Check paths are correct in the cmake summary.
+Remove CMakeCache.txt if any. Set environment variables (PKG_CONFIG_PATH, CMAKE_PREFIX_PATH) before running cmake. Check paths are correct in the cmake summary before the build.
 
 Not working on Windows:
 =======================
