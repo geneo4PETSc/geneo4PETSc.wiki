@@ -9,7 +9,7 @@ Typically, to find PETSc and SLEPc, you need to export:
 - `export CMAKE_PREFIX_PATH="/path/to/petsc/local:${CMAKE_PREFIX_PATH}"`
 - `export CMAKE_PREFIX_PATH="/path/to/slepc/local:${CMAKE_PREFIX_PATH}"`
 
-Typically, if you do not use the metis library compiled by PETSc, to give a hint to find Metis you need to export:
+Typically, if you do not use the Metis library compiled by PETSc, to give an hint to find Metis you need to export:
 - `export Metis_DIR="/path/to/metis/local"`
 - `export CMAKE_PREFIX_PATH="/path/to/metis/local:${CMAKE_PREFIX_PATH}"`
 
