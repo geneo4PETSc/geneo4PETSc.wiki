@@ -16,7 +16,7 @@ Typically, if you do not use the Metis library compiled by PETSc, to give a hint
 Headers are not found:
 ======================
 
-- STL C++ header: do you have a recent C++ compiler (C++11), and, did you install libstdc++-dev ?
+- STL C++ header: do you install a recent C++ compiler (C++11) and libstdc++-dev ?
 - dlfcn.h: did you install libc-dev ?
 
 Symbols are not found when linking:
