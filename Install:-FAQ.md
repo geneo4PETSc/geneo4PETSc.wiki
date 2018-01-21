@@ -16,8 +16,8 @@ Typically, if you do not use the Metis library compiled by PETSc, to give a hint
 Minimal configuration of PETSc and SLEPc:
 =========================================
 
-- ~/petsc> ./configure --with-mpi=1 --download-mumps --download-scalapack ...
-- ~/slepc> ./configure --download-arpack ...
+- ~/petsc> `./configure --with-mpi=1 --download-mumps --download-scalapack ...`
+- ~/slepc> `./configure --download-arpack ...`
 
 Headers are not found:
 ======================
