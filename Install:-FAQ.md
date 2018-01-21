@@ -13,8 +13,8 @@ Typically, if you do not use the Metis library compiled by PETSc, to give a hint
 - `export Metis_DIR="/path/to/metis/local"`
 - `export CMAKE_PREFIX_PATH="/path/to/metis/local:${CMAKE_PREFIX_PATH}"`
 
-What is the minimal configuration of PETSc and SLEPc I should use:
-==================================================================
+Minimal configuration of PETSc and SLEPc:
+=========================================
 
 - ~/petsc> ./configure --with-mpi=1 --download-mumps --download-scalapack ...
 - ~/slepc> ./configure --download-arpack ...
