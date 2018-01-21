@@ -21,4 +21,6 @@ The solver diverges:
 Testing with "too" small matrices and "lots" of domains may fail:
 =================================================================
 
-GenEO is based on local eigen value problems (one per domain). If the A matrix is "too small" and the number of domains is "too big", the local eigen value problems may not be relevant (no physical meaning): the solve may break. Use "big enough" or "real life" (physical) matrices.
+GenEO is based on local eigen value problems (one per domain). If the A matrix is "too small" and the number of domains is "too big", the local eigen value problems may not be relevant (no physical meaning): the solve may break. 
+
+Use "big enough" or "real life" (physical) matrices.
