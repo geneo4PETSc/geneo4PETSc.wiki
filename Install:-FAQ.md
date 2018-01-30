@@ -1,5 +1,5 @@
 Prerequisites are not found:
-============================
+----------------------------
 
 If not done by your bashrc or "module load", you need to export PKG_CONFIG_PATH and/or CMAKE_PREFIX_PATH and/or hints. 
 
@@ -14,25 +14,25 @@ Typically, if you do not use the Metis library compiled by PETSc, to give a hint
 - export CMAKE_PREFIX_PATH="/path/to/metis/local:${CMAKE_PREFIX_PATH}"
 
 Minimal configuration of PETSc and SLEPc:
-=========================================
+-----------------------------------------
 
 - ~/petsc> ./configure --with-mpi=1 --download-mumps --download-scalapack ...
 - ~/slepc> ./configure --download-arpack ...
 
 Headers are not found:
-======================
+----------------------
 
 - STL C++ header: did you install a recent C++ compiler (C++11) and libstdc++-dev ?
 - dlfcn.h: did you install libc-dev ?
 
 Symbols are not found when linking:
-===================================
+-----------------------------------
 
 You need to check that all prerequisites are consistent (unless link may break). Typically, the MPI/Boost/Metis installs found by CMake must be the ones used by PETSc and SLEPc.
 
 In the build directory, remove CMakeCache.txt if any. Set environment variables (PKG_CONFIG_PATH, CMAKE_PREFIX_PATH) before running cmake. Check paths are correct in the cmake summary before the build.
 
 Not working on Windows:
-=======================
+-----------------------
 
 Use debian. Windows is not meant to be supported.
